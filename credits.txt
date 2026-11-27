@@ -1,10 +1,46 @@
 Photo credits / ייחוס צילומים
+All photos: Wikimedia Commons, CC BY-SA. The files here are resized and cropped from the originals (not the original files).
+
+photo-02.jpg
+Title: File:עין סוכות.jpg
+Author: יאיר דב
+Source: https://commons.wikimedia.org/wiki/File:עין_סוכות.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+photo-04.jpg
+Title: File:עין סוכות 3.jpg
+Author: יאיר דב
+Source: https://commons.wikimedia.org/wiki/File:עין_סוכות_3.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+photo-08.jpg
+Title: File:WadiAujaJan072025 01.jpg
+Author: Hagai Agmon-Snir
+Source: https://commons.wikimedia.org/wiki/File:WadiAujaJan072025_01.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+photo-09.jpg
+Title: File:WadiAujaJan072025 04.jpg
+Author: Hagai Agmon-Snir
+Source: https://commons.wikimedia.org/wiki/File:WadiAujaJan072025_04.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+photo-10.jpg
+Title: File:אמת המים נחל ייטב.jpg
+Author: הא בהא טליה
+Source: https://commons.wikimedia.org/wiki/File:אמת_המים_נחל_ייטב.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+photo-12.jpg
+Title: File:Wadi Al-Auja. palestine 2021.jpg
+Author: بدارين (Badarin)
+Source: https://commons.wikimedia.org/wiki/File:Wadi_Al-Auja._palestine_2021.jpg
+License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
 
 photo-14.jpg
 Title: File:Fatzael Valley 023.JPG
-Author: Hanay (Wikimedia Commons user)
+Author: Hanay
 Source: https://commons.wikimedia.org/wiki/File:Fatzael_Valley_023.JPG
 License: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
 
-Six additional photos are withheld until attribution is verified.
 AI-generated images (files with the ai- prefix) are illustrations only and need no photo credit.
